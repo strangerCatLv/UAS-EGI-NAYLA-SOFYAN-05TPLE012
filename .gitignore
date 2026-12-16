@@ -1,2 +1,3 @@
 creditcard.csv
-__pycache__/
+__pycache__/creditcard*.csv
+*.zip
