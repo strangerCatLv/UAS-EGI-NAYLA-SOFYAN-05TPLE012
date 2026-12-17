@@ -83,6 +83,28 @@ hingga prediksi satu transaksi maupun massal.
     c4.metric("Rasio fraud", f"{df['Class'].mean()*100:.2f}%")
     st.info("Gunakan menu di sebelah kiri secara berurutan: Pengantar → Pengolahan & Model → Penerapan.")
 
+    st.divider()
+    st.subheader("Anggota Kelompok 16")
+    members = [
+        ("Egi Nayla Sofyan", "NIM 241011400996"),
+        ("Nendang", "NIM 241011403000"),
+    ]
+    m_cols = st.columns(len(members))
+    for col, (nama, nim) in zip(m_cols, members):
+        with col:
+            st.markdown(f"""
+<div style="border: 1px solid rgba(128,128,128,0.25); border-radius: 10px; padding: 16px;">
+    <div style="font-weight: 600; font-size: 1.05rem; margin-bottom: 4px;">{nama}</div>
+    <div style="color: #6c757d; font-size: 0.9rem;">{nim}</div>
+</div>
+""", unsafe_allow_html=True)
+
+    st.markdown("""
+<br>
+<b>Dosen pengampu: Farizi Ilham, M.Kom.</b><br>
+<span style="color: #6c757d; font-size: 0.9rem;">Program Studi Informatika, Fakultas Ilmu Komputer, Universitas Pamulang</span>
+""", unsafe_allow_html=True)
+
 def page_dataset():
     st.title("🗄️ Tentang Dataset")
     st.markdown("""
